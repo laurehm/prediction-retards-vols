@@ -1,0 +1,4 @@
+flight_data_2024.csv
+__pycache__/
+*.pyc
+.venv/
